@@ -20,6 +20,8 @@ You may also run `RestartControl()` in the AuraSDK class to release, and then ga
 
 ### AuraSDK Methods
 ```java
+//Getter Methods
+
 List<AuraRGBLight> getAllLights() // Gets a list of all lights zones for all devices.
 
 List<AuraRGBLight> getAllLights(AuraDeviceType deviceType) // Gets a list of lights zones for all devices with the specified device type.
@@ -29,6 +31,8 @@ List<AuraSDKDevice> getDevices() // Gets a list of all devices.
 List<AuraSDKDevice> getDevices(AuraDeviceType deviceType) // Gets a list of all devices of certain device type.
 
 Map<AuraSDKDevice, List<AuraRGBLight>> getLightsWithDevice() // Gets a map of devices valued by a list of their available light zones.
+
+//Functional Methods
 
 void setAllColors(Color color) // Sets the color for all devices.
 
