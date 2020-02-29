@@ -1,5 +1,7 @@
 Welcome to the Asus Aura SDK Java wrapper wiki.
 
+## Note: This will only work on a 32bit jvm (as it is pointed to the 32 bit dll).
+
 # Class Documentation
 
 See the pages on the right sidebar.
@@ -64,3 +66,7 @@ public class Quickstart
     }
 }
 ```
+
+### Com4j Footnote
+Some objects from the package `ca.fiercest.aurasdk.com4j` are public to be accessed by the frontend wrapper. These are all denoted by `I{name}`
+and I do not recommend using them unless you are creating a PR or adding functionality.
