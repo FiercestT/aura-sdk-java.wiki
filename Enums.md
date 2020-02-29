@@ -1,7 +1,8 @@
 ### AuraDeviceType
-
+Enum with the available DeviceTypes for an AuraSDKDevice.
 ```java
 // Values
+
 All(0x00000000),
 Motherboard(0x00010000),
 Motherboard_LED_Strip(0x00011000),
@@ -21,6 +22,7 @@ Chassis(0x000B0000),
 Projector(0x000C0000);
 
 //Methods
+
 int getId() //Gets the associated int value for the device type. This value is sent directly to the SDK.
 
 static AuraDeviceType byInt(int id) // Gets an AuraDeviceType by its int based id value.
