@@ -1,4 +1,4 @@
-###AuraDeviceType
+### AuraDeviceType
 
 ```java
 // Values
@@ -25,5 +25,3 @@ int getId() //Gets the associated int value for the device type. This value is s
 
 static AuraDeviceType byInt(int id) // Gets an AuraDeviceType by its int based id value.
 ```
-
-## Methods
